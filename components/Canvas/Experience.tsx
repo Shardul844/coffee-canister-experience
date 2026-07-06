@@ -9,11 +9,7 @@ import Lid from "@/components/Models/Lid";
 import { LID_FLOAT_TILT_X, LID_FLOAT_TILT_Z, LID_OPEN_LIFT, LID_REST_Y } from "@/lib/story";
 import type { SceneState } from "@/lib/types";
 import { createInitialSceneState } from "@/lib/types";
-import {
-  EffectComposer,
-  Bloom,
-  Vignette,
-} from "@react-three/postprocessing";
+
 import DustParticles from "@/components/Particles/DustParticles";
 
 interface ExperienceProps {
@@ -183,21 +179,6 @@ export default function Experience({ state }: ExperienceProps) {
   color="#FFFFFF"
 />
 
-<Environment
-  preset="apartment"
-  resolution={256}
-  blur={0.5}
-/>
-
-<ContactShadows
-  position={[0, -0.091, 0]}
-  opacity={0.8}
-  scale={0.85}
-  blur={2}
-  far={0.25}
-  resolution={512}
-  color="#3D2A1D"
-/>
 
 <Environment
   preset="apartment"
